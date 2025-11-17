@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Haga su reserva</h1>
+   <form action="procesareserva.php" method="get">
+     <fieldset>
+    <legend>Datos Personales</legend>
+
+  <!-- Input para el nombre -->
+  <label for="nombre">Nombre:</label>
+  <input type="text" id="nombre" name="nombre" 
+         required maxlength="100" autofocus>
+  <br><br>
+
+  <!-- Input para los apellidos -->
+  <label for="apellidos">Apellidos:</label>
+  <input type="text" id="apellidos" name="apellidos" 
+         required maxlength="100">
+  <br><br>
+    <label for="dni">DNI:</label>
+    <input type="text" id="dni" name="dni" 
+       required maxlength="10" placeholder="DNI con letra">
+    <br><br>
+    </fieldset>
+    <fieldset>
+    <legend>Datos de su estancia</legend>
+
+  <input type="radio" id="individual" name="Habitacion" value="Individual" required>
+  <label for="individual">Individual</label><br>
+
+  <input type="radio" id="doble" name="Habitacion" value="Doble">
+  <label for="doble">Doble</label><br>
+
+  <input type="radio" id="triple" name="Habitacion" value="Triple">
+  <label for="triple">Triple</label>
+    <br><br>
+    <label for="numPersonas">Número de personas:</label>
+<select id="numPersonas" name="numPersonas" required>
+  <option value="">Seleccione...</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+</select>
+<br><br>
+<input type="checkbox" id="mascotas" name="mascotas" value="sí">
+<label for="mascotas">Llevo mascotas</label>
+<br><br>
+  <label for="fechaLlegada">Fecha de llegada:</label>
+<input type="date" id="fechaLlegada" name="fechaLlegada" required>
+<br><br>
+<label for="horaLlegada">Hora de llegada:</label>
+<input type="time" id="horaLlegada" name="horaLlegada" required>
+<br><br>
+  </fieldset>
+ <!-- Botón de enviar -->
+  <button type="submit">Enviar</button>
+
+  <!-- Botón de reiniciar -->
+  <button type="reset">Reiniciar</button>
+
+  <a href="index.html">Volver</a>
+</form>
+</html>
